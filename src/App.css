@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Crimson+Pro:ital,wght@0,400;1,300&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #0D0400;
+  font-family: 'Crimson Pro', serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2.5rem 1rem;
+  background: radial-gradient(ellipse at 50% 0%, #3D1A00 0%, #1A0900 60%, #0D0400 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+#root::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent, transparent 40px,
+    rgba(201,146,42,0.03) 40px,
+    rgba(201,146,42,0.03) 41px
+  );
+  pointer-events: none;
+}
+
+h1 {
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #F0C060;
+  text-align: center;
+  text-shadow: 0 0 24px rgba(240,192,96,0.45);
+  margin-bottom: 0.4rem;
+  animation: glow 3s ease-in-out infinite;
+}
+
+@keyframes glow {
+  0%, 100% { text-shadow: 0 0 18px rgba(240,192,96,0.35); }
+  50%       { text-shadow: 0 0 40px rgba(240,192,96,0.75); }
+}
+
+h3 {
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 1.1rem;
+  font-weight: 400;
+  letter-spacing: 0.15em;
+  color: #F0C060;
+  text-align: center;
+  background: rgba(201,146,42,0.08);
+  border: 1px solid rgba(201,146,42,0.22);
+  border-radius: 10px;
+  padding: 0.5rem 2rem;
+  margin: 0.3rem 0;
+  min-width: 200px;
+}
+
+button:first-of-type {
+  margin-top: 1.4rem;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 30%, #8B3A0F, #4A1C06);
+  border: 2px solid rgba(201,146,42,0.5);
+  color: #F0C060;
+  font-family: 'Cinzel Decorative', cursive;
+  font-size: 0.72rem;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  box-shadow: 0 4px 28px rgba(0,0,0,0.6), inset 0 1px 0 rgba(240,192,96,0.12);
+  transition: transform 0.12s, background 0.12s, box-shadow 0.12s;
+  outline: none;
+}
+
+button:first-of-type:hover {
+  background: radial-gradient(circle at 40% 30%, #A04A18, #5A2408);
+  box-shadow: 0 6px 32px rgba(232,93,4,0.35), inset 0 1px 0 rgba(240,192,96,0.15);
+}
+
+button:first-of-type:active {
+  transform: scale(0.93);
+  background: radial-gradient(circle at 40% 30%, #C06020, #6A2A0A);
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5), inset 0 2px 6px rgba(0,0,0,0.4);
+}
+
+button:last-of-type {
+  background: transparent;
+  border: 1px solid rgba(201,146,42,0.25);
+  color: rgba(240,192,96,0.5);
+  font-family: 'Crimson Pro', serif;
+  font-size: 0.9rem;
+  letter-spacing: 0.12em;
+  padding: 0.4rem 1.6rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s, background 0.2s;
+  outline: none;
+}
+
+button:last-of-type:hover {
+  color: rgba(240,192,96,0.9);
+  border-color: rgba(201,146,42,0.55);
+  background: rgba(201,146,42,0.07);
+}
+
+button:last-of-type:active {
+  transform: scale(0.97);
+}
